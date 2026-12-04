@@ -1,8 +1,8 @@
-<h1 align="center">Olá, eu sou João Gabriel! 👋</h1>
+
 
 <p align="center">
   <samp>
-    Engenheiro de Software formado pela <b>UniBrasil</b>, apaixonado por tecnologia e desenvolvimento de software.<br>
+    Engenheiro de Software formado pela <b>UniBrasil</b><br>
     Construo aplicações web completas — do banco de dados à interface — com foco em soluções que fazem a diferença.
   </samp>
 </p>
